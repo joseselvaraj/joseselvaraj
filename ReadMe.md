@@ -1,0 +1,18 @@
+# 💫 About Me:
+I’m Josiah, a 2nd-year B.Tech AI & Data Science student who built a real-time Network Intrusion Detection System from scratch and put it on the web for anyone to test. 🧑‍💻 What I do today• Code in Python, C and SQL to sift through traffic logs, sensor feeds and messy CSVs.• Shape data with Pandas, NumPy and scikit-learn, then train models that spot rare attacks thanks to SMOTE.• Wrap it all in Django or Flask so users can click a button and get answers. 🔍 Internship highlightAt CodTech Technology Solutions, I trained an XGBoost model that flags threats with high accuracy and wired it into a live dashboard. Precision, recall and F1 were tracked on every build to keep me honest. 📚 Learning path• B.Tech, Karunya Institute of Tech & Sciences (grad ’26).• German A1 to work easily with teams across borders.• Fresh badges in MongoDB, AWS Cloud, Cisco Python and Supervised ML. 🤝 How I workClear talk, steady deadlines and dashboards anyone can read—thanks to Power BI and Tableau. Friends say I ask “why?” until the problem is simple, then ship a neat fix. 🚧 Side questsIoT mini projects, data-driven hacks on GitHub, weekend bug-bounty practice.
+
+
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/jose_selvaraj?igsh=MWd6dGI1ajJxZ251cg==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/josiah-selvaraj/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:josiahselvaraj@karunya.edu.in) 
+
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=joseselvaraj&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=joseselvaraj&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=joseselvaraj&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=joseselvaraj&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
